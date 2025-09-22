@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "frontKomunikatorv2.Client": {
+      "commandName": "Project",
+      "launchBrowser": true
+    }
+  }
+}
